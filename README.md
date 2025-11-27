@@ -2,16 +2,9 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SidneySM1&color=1B2845&style=flat-square)
 
-Sou desenvolvedor focado em **soluções práticas**, automações, melhorias de UX/UI e construção de sistemas completos — desde o backend ao visual final.
+Desenvolvedor **Pleno** com **3 anos de experiência**, focado em criar **soluções eficientes**, interfaces modernas, automações e sistemas completos que entregam resultado real.
 
-Atualmente estou cursando **Análise e Desenvolvimento de Sistemas** e sempre evoluindo em áreas como:
-
-- 🔧 Desenvolvimento full-stack  
-- 📐 Arquitetura, OOP e boas práticas  
-- 🎨 Interfaces modernas & usabilidade (HCI)  
-- ⚙️ Sistemas corporativos com Adianti  
-- 🧠 Inteligência Artificial aplicada à produtividade  
-- 📊 Otimização e automação de processos  
+Atuo tanto no **backend** quanto no **frontend**, sempre buscando melhorar performance, experiência do usuário e arquitetura das aplicações.
 
 ---
 
@@ -22,6 +15,12 @@ Atualmente estou cursando **Análise e Desenvolvimento de Sistemas** e sempre ev
 
 ### 🔗 GitHub  
 👉 **https://github.com/SidneySM1**
+
+### 🔗 LinkedIn  
+👉 **https://www.linkedin.com/in/sidneysm/**
+
+### ✉️ E-mail  
+👉 **sidneymota.sss@gmail.com**
 
 ---
 
@@ -48,29 +47,26 @@ Atualmente estou cursando **Análise e Desenvolvimento de Sistemas** e sempre ev
 
 ---
 
-## 📲 Conecte-se comigo  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B2845?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-
----
-
 ## ⚒️ Minhas Skills
 
-### 🖥️ Backend & Lógica
+### 🖥️ Backend
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1B2845?style=for-the-badge)
 
-### 🧩 Frameworks & Ferramentas
-![Adianti](https://img.shields.io/badge/Adianti-1B2845?style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-
 ### 🎨 Front-End & UX/UI
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+### 🧩 Ferramentas & Frameworks
+![Adianti](https://img.shields.io/badge/Adianti-1B2845?style=for-the-badge)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
 ### 🛢️ Banco de Dados
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
